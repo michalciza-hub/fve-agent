@@ -1,21 +1,5 @@
 [
   {
-    "cas": "16.12.2026 19:01",
-    "mod": "DEFAULT",
-    "duvod": "Standardni provoz",
-    "baterie_pct": null,
-    "baterie_w": null,
-    "vyroba_w": null,
-    "spotreba_w": null,
-    "odber_site_w": null,
-    "cena_czk": 4.948,
-    "cena_level": "high",
-    "oblacnost_dnes_pct": 92,
-    "slunce_dnes_h": 3.1,
-    "oblacnost_zitrek_pct": 92,
-    "slunce_zitrek_h": 1.9
-  },
-  {
     "cas": "16.12.2026 19:15",
     "mod": "DEFAULT",
     "duvod": "Standardni provoz",
@@ -11517,6 +11501,22 @@
     "oblacnost_dnes_pct": 82,
     "slunce_dnes_h": 2.2,
     "oblacnost_zitrek_pct": 84,
+    "slunce_zitrek_h": 5.4
+  },
+  {
+    "cas": "24.12.2026 07:31",
+    "mod": "DEFAULT",
+    "duvod": "Cena 2.146 Kc nad prahem 1.82 Kc - ukoncuji setreni baterie",
+    "baterie_pct": null,
+    "baterie_w": null,
+    "vyroba_w": null,
+    "spotreba_w": null,
+    "odber_site_w": null,
+    "cena_czk": 2.146,
+    "cena_level": "medium",
+    "oblacnost_dnes_pct": 88,
+    "slunce_dnes_h": 2.1,
+    "oblacnost_zitrek_pct": 87,
     "slunce_zitrek_h": 5.4
   }
 ]
