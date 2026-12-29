@@ -1,21 +1,5 @@
 [
   {
-    "cas": "21.12.2026 17:15",
-    "mod": "DEFAULT",
-    "duvod": "Standardni provoz",
-    "baterie_pct": null,
-    "baterie_w": null,
-    "vyroba_w": null,
-    "spotreba_w": null,
-    "odber_site_w": null,
-    "cena_czk": 5.454,
-    "cena_level": "high",
-    "oblacnost_dnes_pct": 97,
-    "slunce_dnes_h": 1.1,
-    "oblacnost_zitrek_pct": 88,
-    "slunce_zitrek_h": 1.1
-  },
-  {
     "cas": "21.12.2026 17:31",
     "mod": "DEFAULT",
     "duvod": "Standardni provoz",
@@ -11516,6 +11500,22 @@
     "cena_level": "low",
     "oblacnost_dnes_pct": 95,
     "slunce_dnes_h": 2.8,
+    "oblacnost_zitrek_pct": 98,
+    "slunce_zitrek_h": 0.1
+  },
+  {
+    "cas": "29.12.2026 05:15",
+    "mod": "BLOCKING_GRID_OVERFLOW",
+    "duvod": "Cena 0.593 Kc pod hysterezi 0.65 Kc - drzim zakaz pretoku",
+    "baterie_pct": null,
+    "baterie_w": null,
+    "vyroba_w": null,
+    "spotreba_w": null,
+    "odber_site_w": null,
+    "cena_czk": 0.593,
+    "cena_level": "low",
+    "oblacnost_dnes_pct": 95,
+    "slunce_dnes_h": 2.7,
     "oblacnost_zitrek_pct": 98,
     "slunce_zitrek_h": 0.1
   }
