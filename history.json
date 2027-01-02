@@ -1,21 +1,5 @@
 [
   {
-    "cas": "26.12.2026 01:31",
-    "mod": "DEFAULT",
-    "duvod": "Standardni provoz",
-    "baterie_pct": null,
-    "baterie_w": null,
-    "vyroba_w": null,
-    "spotreba_w": null,
-    "odber_site_w": null,
-    "cena_czk": 2.484,
-    "cena_level": "high",
-    "oblacnost_dnes_pct": 95,
-    "slunce_dnes_h": 1.8,
-    "oblacnost_zitrek_pct": 81,
-    "slunce_zitrek_h": 2.7
-  },
-  {
     "cas": "26.12.2026 01:45",
     "mod": "DEFAULT",
     "duvod": "Standardni provoz",
@@ -11518,5 +11502,21 @@
     "slunce_dnes_h": 4.7,
     "oblacnost_zitrek_pct": 71,
     "slunce_zitrek_h": 5.5
+  },
+  {
+    "cas": "02.01.2027 14:01",
+    "mod": "DEFAULT",
+    "duvod": "Standardni provoz",
+    "baterie_pct": null,
+    "baterie_w": null,
+    "vyroba_w": null,
+    "spotreba_w": null,
+    "odber_site_w": null,
+    "cena_czk": 2.847,
+    "cena_level": "medium",
+    "oblacnost_dnes_pct": 73,
+    "slunce_dnes_h": 4.5,
+    "oblacnost_zitrek_pct": 67,
+    "slunce_zitrek_h": 6.3
   }
 ]
